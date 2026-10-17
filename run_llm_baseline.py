@@ -133,6 +133,7 @@ def main():
     parser.add_argument("--dataset", default="mdace-icd10cm")
     parser.add_argument("--split", choices=["all", "train", "validation", "test"], default="all")
     parser.add_argument("--limit", type=int, help="First N records, for explicit smoke tests only")
+    parser.add_argument("--include-aids", nargs="+", help="Run only these exact record IDs")
     parser.add_argument("--context-length", required=True, type=int)
     parser.add_argument("--max-output-tokens", type=int, default=1024)
     parser.add_argument("--temperature", type=float, default=0.0)
@@ -154,6 +155,10 @@ def main():
         parser.error("Require 0 < output budget < context length")
     if args.limit is not None and args.limit < 1:
         parser.error("--limit must be positive")
+    if args.include_aids and len(set(args.include_aids)) != len(args.include_aids):
+        parser.error("--include-aids contains duplicate IDs")
+    if args.include_aids and (args.limit is not None or args.shard_count != 1 or args.exclude_results):
+        parser.error("--include-aids cannot be combined with --limit or sharding")
     if args.temperature < 0 or not 0 < args.top_p <= 1:
         parser.error("Invalid sampling settings")
     if args.shard_count < 1 or not 0 <= args.shard_index < args.shard_count:
@@ -207,6 +212,13 @@ def execute(args, output):
     if args.limit:
         data = data.select(range(min(args.limit, len(data))))
     rows = [dict(r) for r in data]
+    if args.include_aids:
+        requested = set(args.include_aids)
+        available = {str(r["aid"]) for r in rows}
+        missing = requested - available
+        if missing:
+            raise ValueError("Requested record IDs not found: " + ", ".join(sorted(missing)))
+        rows = [r for r in rows if str(r["aid"]) in requested]
     if not rows or len({r["aid"] for r in rows}) != len(rows):
         raise ValueError("Empty dataset or duplicate record IDs")
     trie = OrderedDict((code, i) for i, code in enumerate(sorted(xml_trie.lookup), 1))
@@ -218,7 +230,7 @@ def execute(args, output):
         template_kwargs["reasoning_effort"] = args.reasoning_effort
     settings = {"model_path": str(Path(args.model_path).resolve()), "served_model": args.served_model,
                 "base_url": args.base_url, "dataset": args.dataset, "split": args.split,
-                "limit": args.limit,
+                "limit": args.limit, "include_aids": sorted(args.include_aids) if args.include_aids else None,
                 "context_length": args.context_length,
                 "max_output_tokens": args.max_output_tokens, "temperature": args.temperature,
                 "top_p": args.top_p, "seed": args.seed, "message_mode": args.message_mode,
@@ -228,7 +240,7 @@ def execute(args, output):
                 "vocabulary_sha256": digest(list(trie)), "cms_year": 2022,
                 "versions": {"transformers": transformers.__version__, "datasets": datasets.__version__}}
     full_digest = settings["dataset_sha256"]
-    comparison_keys = ["model_path", "served_model", "dataset", "split", "limit",
+    comparison_keys = ["model_path", "served_model", "dataset", "split", "limit", "include_aids",
                        "context_length", "max_output_tokens", "temperature", "top_p",
                        "seed", "message_mode", "instructions", "template_kwargs",
                        "template_sha256", "vocabulary_sha256", "cms_year", "versions"]
