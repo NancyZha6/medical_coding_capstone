@@ -1,0 +1,25 @@
+[Admission ID]
+{admission_id}
+
+[Original patient notes]
+{clinical_notes}
+
+[CLH report]
+{clh_report}
+
+[Ground-truth]
+{ground_truth}
+
+[Precomputed differences]
+{differences}
+
+[Automatic checks already completed by Python]
+{automatic_checks}
+
+[Official ICD-10-CM FY2022 April references]
+{official_reference}
+
+[End of supplied data]
+Explain these known prediction differences from the original notes and classify
+them under the system taxonomy. Cover every pending difference ID exactly once.
+{feedback}

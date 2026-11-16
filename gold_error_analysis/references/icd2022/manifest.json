@@ -1,0 +1,26 @@
+{
+  "release": "ICD-10-CM FY2022 April 1 update",
+  "sha256": "eb2eb45af875d7c6f2f4cba7ba651a5c86be9a53dc3bb1c6c84b09e4059889ff",
+  "sources": {
+    "order.txt": {
+      "url": "https://ftp.cdc.gov/pub/health_statistics/nchs/Publications/ICD10CM/2022/icd10cm_order_2022.txt",
+      "sha256": "6fd40ef6ab4860d3299578bf15fa7e2dba17d271efc3929c56b3353a45f22cc7"
+    },
+    "tabular.xml": {
+      "url": "https://ftp.cdc.gov/pub/health_statistics/nchs/Publications/ICD10CM/2022/icd10cm_tabular_2022.xml",
+      "sha256": "a75ebed3efc3d61a6641593fb575a1972c92cdef83eaa397990a428eda226248"
+    },
+    "index.xml": {
+      "url": "https://ftp.cdc.gov/pub/health_statistics/nchs/Publications/ICD10CM/2022/icd10cm_index_2022.xml",
+      "sha256": "ed499c12d22a41e556221f846d7f78a4a86c50043fdfd44b72afb53655f705e3"
+    },
+    "guidelines.pdf": {
+      "url": "https://www.cms.gov/files/document/fy-2022-icd-10-cm-coding-guidelines-updated-02012022.pdf",
+      "sha256": "6e8d7e2cae4a5db403ca3f819fb3b45df94d448e66449d2c608c2dcf7409f039"
+    }
+  },
+  "entries": 95528,
+  "valid_codes": 72750,
+  "rules": 25646,
+  "index_entries": 54519
+}

@@ -1,0 +1,2 @@
+# Only needed to rebuild the bundled references; not needed on the inference server.
+pypdf==6.1.3
