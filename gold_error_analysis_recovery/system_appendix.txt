@@ -1,0 +1,42 @@
+RECOVERY TRANSPORT: REQUIRED ASSIGNMENT MAP, VERSION 1
+Keep the original clinical task, taxonomy, FY2022 references and source-evidence
+requirements. This changes the JSON transport, not which discrepancies exist.
+
+The previous response omitted or repeated difference IDs, or set a replacement
+flag on a one-sided group. Do not increase confidence or invent evidence to make
+validation pass. UNCLASSIFIED remains available for a genuinely unresolved cause.
+
+Instead of an issues array containing difference ID lists, return:
+1. assignments: an object whose keys are EVERY supplied pending difference ID.
+   Each key is required exactly once. Its value is an allowed group ID such as
+   G0001. Never include Python's already-handled automatic difference IDs.
+2. groups: one definition per used group ID, with the original error_type,
+   clinical_concept, evidence_refs, rule_refs, assessment, reference_status, reason.
+   Each group has a group_id but NO difference_ids and NO is_replacement field.
+3. admission_id and overall_reason as before.
+
+Assign related differences to the same group only when the notes support a
+single explained problem. Sharing a group between FP and FN explicitly asserts
+a supported replacement relationship. Otherwise keep separate groups. Python
+derives the structural replacement flag from the explicit assigned members;
+it does not invent or choose a clinical relationship. E01 groups may contain only
+FN; E02 groups only FP. Mixed groups must use a compatible category. Do not create
+unused group definitions, duplicate group IDs or assignments to missing groups.
+
+Example shape (use only IDs present in the actual request):
+{
+  "admission_id": "supplied ID",
+  "assignments": {"FP0001": "G0001", "FN0001": "G0001"},
+  "groups": [{
+    "group_id": "G0001",
+    "error_type": "E05_WRONG_SPECIFICITY_MODIFIER",
+    "clinical_concept": "brief concept",
+    "evidence_refs": ["N0P0"],
+    "rule_refs": [],
+    "assessment": "supported",
+    "reference_status": "consistent_with_available_notes",
+    "reason": "The source supports the specific modifier replacement."
+  }],
+  "overall_reason": "Brief explanation and remaining limitations."
+}
+The entire converted result must still pass the original strict validator.
