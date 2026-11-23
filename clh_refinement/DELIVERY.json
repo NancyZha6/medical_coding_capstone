@@ -1,0 +1,80 @@
+{
+  "method": "clh_gold_blind_note_audit_controller_v1",
+  "date_local": "2026-11-16",
+  "timezone": "America/New_York",
+  "verification": {
+    "new_synthetic_and_mock_tests": 23,
+    "existing_gold_analysis_and_recovery_regressions": 79,
+    "total_passed": 102,
+    "local_real_data_check": {
+      "notes": 355,
+      "admissions": 183,
+      "patients": 178,
+      "baseline_TP_FP_FN": [
+        790,
+        882,
+        1191
+      ],
+      "validity_TP_FP_FN": [
+        790,
+        803,
+        1191
+      ],
+      "new_model_requests": 0
+    },
+    "real_llm_pilot_executed": false
+  },
+  "runtime": "No gold codes, evidence spans, previous error analysis, or FP/FN used by agents.",
+  "dependencies": "Existing unchanged gold_error_analysis package and pinned FY2022 reference bank; Pydantic 2, httpx, pyarrow or polars.",
+  "original_clh_and_analysis_files_modified": false,
+  "files": {
+    "clh_refinement/README.md": {
+      "sha256": "03acbbba0a28b3dc60bb1a6e59d177f319f36a259bf1e36661db3042ab45af42",
+      "bytes": 12462
+    },
+    "clh_refinement/__init__.py": {
+      "sha256": "efcbb9779809ce4fbbbbba3ae2732c7f70876587f72e130249f88b4883efef5a",
+      "bytes": 124
+    },
+    "clh_refinement/client.py": {
+      "sha256": "344a4bbf80d396d4f5f0c6e9264690c4db0a78aeb67e1bf036e3f9a2984c7ff9",
+      "bytes": 7968
+    },
+    "clh_refinement/data.py": {
+      "sha256": "2292510352f56ccb46f9ab71b75a572cb0a3edce031a9e6d26a497af8be2abbe",
+      "bytes": 4880
+    },
+    "clh_refinement/evaluate.py": {
+      "sha256": "b1f67d83f7fa51f3d1572db7191c713806f9be06e7408f61c22bd7b9b2e72d2b",
+      "bytes": 8518
+    },
+    "clh_refinement/prompts/auditor.txt": {
+      "sha256": "7cee07c3767b393a829f552aec25ce6ba708102060555c127d73e402708bbd80",
+      "bytes": 2686
+    },
+    "clh_refinement/prompts/controller.txt": {
+      "sha256": "768b0764444cc2c855fa6aa712def5b6e900512e6b8197fe82e6d59bdbda0c65",
+      "bytes": 2147
+    },
+    "clh_refinement/protocol.py": {
+      "sha256": "aabdd30d47f6dbd86e8265ce7356e8b09507fb51f1cdd8765e8c1382535a633b",
+      "bytes": 12259
+    },
+    "clh_refinement/reference.py": {
+      "sha256": "377893a77b2f9d848f2f375493c26f960cc5f7b6937218d480f8eed473261e29",
+      "bytes": 3708
+    },
+    "clh_refinement/run.py": {
+      "sha256": "347697383121121f2ff5d2b2ce91ed3338395f0a1dd9210bf153288f65cfff14",
+      "bytes": 14559
+    },
+    "clh_refinement/run.sh": {
+      "sha256": "b4fd75c69cdd68024656c2d578c7889cd47b15aa700cbc9e4b26beb4cba3174e",
+      "bytes": 1846
+    },
+    "clh_refinement/tests/test_refinement.py": {
+      "sha256": "760b1c61c808cd95cb39cc202c41458da16e051b65b9d4a07ab6cd30c823f53d",
+      "bytes": 14143
+    }
+  }
+}

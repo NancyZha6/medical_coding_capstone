@@ -1,0 +1,36 @@
+{
+  "method": "clh_refinement_targeted_recovery_v1",
+  "date_local": "2026-11-18",
+  "verification": {
+    "recovery_tests_passed": 13,
+    "existing_regression_tests_passed": 102,
+    "total_tests_passed": 115,
+    "frozen_original_source_delivery_hashes_verified": true,
+    "real_server_recovery_executed": false
+  },
+  "scope": "Only unsuccessful notes; offline duplicate-evidence repair with unchanged v1 validator; bounded targeted generation; format-only derived evaluation view.",
+  "original_outputs_modified": false,
+  "model_requests_in_local_tests": 0,
+  "files": {
+    "clh_refinement_recovery/README.md": {
+      "bytes": 8148,
+      "sha256": "24cbfe481ad1e0ecb51b168883e64a8831e9e246f421e771a5264923eb87e93f"
+    },
+    "clh_refinement_recovery/__init__.py": {
+      "bytes": 133,
+      "sha256": "3357b50264630614928c5c20c56283fdcdab88293ad2575811d97a26237d3c58"
+    },
+    "clh_refinement_recovery/core.py": {
+      "bytes": 9880,
+      "sha256": "d05d13988a7ccb989386e5842feffd98a8e19f95a77ecd27cddeb7c8217e7f3b"
+    },
+    "clh_refinement_recovery/run.py": {
+      "bytes": 16592,
+      "sha256": "bc72eab77e6698c0776b59239e64960d6d62fa9f158c4ccf8876c26d929d5dd7"
+    },
+    "clh_refinement_recovery/tests/test_refinement_recovery.py": {
+      "bytes": 10276,
+      "sha256": "f06e3cf984d40945a0d21dd3afd317c5e3e1dea837c98e06d30dab0a8da9ab42"
+    }
+  }
+}
