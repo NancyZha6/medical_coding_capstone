@@ -1,0 +1,86 @@
+{
+  "method": "clh_gold_blind_evidence_gate_candidate_a_r1_20261124",
+  "date_local": "2026-11-24",
+  "timezone": "America/New_York",
+  "revision": "R1 separates clinical support from mapping/applicability uncertainty and fixes summary metadata; no changes to old releases or results.",
+  "verification": {
+    "r1_tests_passed": 41,
+    "prior_regressions_passed": 73,
+    "total_tests_passed": 114,
+    "offline_development_cohort": {
+      "full_baseline_notes": 560,
+      "split": "development",
+      "selected_notes": 355,
+      "selected_admissions": 183,
+      "selected_patients": 178,
+      "split_notes": 355,
+      "notes_per_split": {
+        "test": 84,
+        "development": 355,
+        "validation": 121
+      }
+    },
+    "offline_model_requests": 0,
+    "old_v1_and_recovery_unchanged": true,
+    "original_candidate_a_unchanged": true,
+    "real_server_r1_pilot_executed": false
+  },
+  "files": {
+    "clh_refinement_v2a_r1/README.md": {
+      "sha256": "e4d90a5e5d2c60baa5bbc6f98656e36216e54703359c88cb4d27efadb98ea86b",
+      "bytes": 11672
+    },
+    "clh_refinement_v2a_r1/__init__.py": {
+      "sha256": "84e336af3529eb2c5ba53cf56d934124af7e24941bdd8c8093722e29c431989c",
+      "bytes": 143
+    },
+    "clh_refinement_v2a_r1/client.py": {
+      "sha256": "0ddd2b3215f3a36f0cd3e60280dc781a9904e24c0298099b415b8ba2dbd518a0",
+      "bytes": 1475
+    },
+    "clh_refinement_v2a_r1/evaluate.py": {
+      "sha256": "e7593620352220654c928197965a91bff6d8c1ce427150be3619232120192c30",
+      "bytes": 6785
+    },
+    "clh_refinement_v2a_r1/pipeline.py": {
+      "sha256": "f1a2452de1525dacbfeae9f1cc8c157dbe3327c605913e92367469879b1a5d0e",
+      "bytes": 3112
+    },
+    "clh_refinement_v2a_r1/prompts/auditor.txt": {
+      "sha256": "e91d707b16c90082cb7b75e68ccc4e256c6ef1eed46d4098c207a72b4fb6db36",
+      "bytes": 3691
+    },
+    "clh_refinement_v2a_r1/prompts/controller.txt": {
+      "sha256": "4a3db39196c849c83fff903b5087bb7de80aa447cfa38719baccb6144293796a",
+      "bytes": 2357
+    },
+    "clh_refinement_v2a_r1/prompts/verifier.txt": {
+      "sha256": "4b447216d39bec7516f5f99fa0439c3aca5db4826172f59f4bbf1d3adf00294c",
+      "bytes": 3747
+    },
+    "clh_refinement_v2a_r1/protocol.py": {
+      "sha256": "207d6dbb68192359d35915a818e9a92af4e1e58b7b845939caf2a32964646d09",
+      "bytes": 16690
+    },
+    "clh_refinement_v2a_r1/reference.py": {
+      "sha256": "f86d15b6b7eb669d2d8fcc29bc8e3ef9d4a35edad028ee05f4251d30f9f32991",
+      "bytes": 2761
+    },
+    "clh_refinement_v2a_r1/run.py": {
+      "sha256": "2937191915dc300d4fbf804f9db611946edd3b71b1f2c333500e82b1a3fee907",
+      "bytes": 11690
+    },
+    "clh_refinement_v2a_r1/run.sh": {
+      "sha256": "5beb87f3de5256747d9305dad44b41cc5358619e3bfc6496f68a70bd3a214a7d",
+      "bytes": 1650
+    },
+    "clh_refinement_v2a_r1/schema.py": {
+      "sha256": "1898954fc5b3add492b876755b2170bc7a9032936f7811e9b8d1437878f5b561",
+      "bytes": 5395
+    },
+    "clh_refinement_v2a_r1/tests/test_candidate_a_r1.py": {
+      "sha256": "0da76a24cc49a595a1ba05aef47e3ba9453109e6d822a856f72326fe754ceb93",
+      "bytes": 26829
+    }
+  }
+}
