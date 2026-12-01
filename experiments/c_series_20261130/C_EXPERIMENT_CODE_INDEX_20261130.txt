@@ -1,0 +1,64 @@
+C-series source inventory and frozen C08 test release
+Date: 2026-11-30
+Verified GitHub main: 2c8f42c08fa5aa54c26e729910ab5e62c3ab03b6
+Repository: NancyZha6/medical_coding_capstone
+Commit identity: NancyZha6 <yiningzha6@gmail.com>
+
+STATUS BEFORE THIS RELEASE
+V1/R1 and B1/B2/compact workflows are tracked at the verified main revision.
+C development, C full development v3, C validation/recovery, and seven-variant
+metrics are local untracked sources and have not been uploaded to main.
+The accompanying path list is a source-only pending commit plan. No push has
+been performed by preparing this inventory.
+
+ACTIVE DEVELOPMENT
+clh_c_development_20261127_v2/ + experiments/clh_c_development_20261127_v2/
+run_clh_c_v2_pilot_20261127.sh: actual 49-note operational pilot dependency.
+recover_clh_c_pilot_20261128.py: separate historical two-note pilot recovery.
+clh_c_full_20261128_v3/ + experiments/clh_c_full_20261128_v3/
+run_clh_c_full_20261128_v3.sh: 355-note development, C08/C24/COV8.
+recover_clh_c_full_20261128.py: separate eight-note COV8 recovery.
+C24 uses adaptive up-to24 depth, not fixed top24; C08 remains fixed top8.
+Older C prototype/full-v1/full-v2 folders remain on disk; they are not current
+runtime dependencies and are omitted from this active release.
+
+VALIDATION
+run_clh_c_validation_20261128.py and .sh: matched three-arm validation.
+recover_clh_c_validation_20261129.py: one-note discovery citation recovery.
+Shared validation cohort: 121 notes / 59 admissions / 59 patients.
+
+EVALUATION
+summarize_clh_validation_all7_20261130.py: offline matched seven-variant
+full-output metrics, per-code sensitivity, macro-recall, FP/FN and FP per admission.
+Report artifacts and private row-level data are outside the Git repository.
+
+C08 TEST
+run_clh_c08_test_20261130.py and .sh: fresh V1 Auditor, enhanced fixed top8
+retrieval, compact JSON Controller. No pre-run B1 Controller is required.
+Same frozen V1 Auditor/Controller prompts, Qwen checkpoint, thinking=false,
+temperature=0, top_p=1, seed=1 and FY2022 resources as the selected experiment.
+Test cohort: 84 notes / 60 admissions / 59 patients, fixed patient manifest.
+Initial output 4096, maximum 16384, at most three attempts per stage; growth
+only after length truncation and within prompt+output context.
+Exact repeated audit evidence IDs may be deduplicated; unknown IDs still fail.
+After a nonfatal exhausted C08 Controller with a valid audit, on-demand bounded
+B1 fallback preserves the validation fallback meaning, with explicit failure
+status and its additional cost. Failed audit/fallback retains original CLH;
+ambiguous requests stop. No failed notes are silently excluded or marked ok.
+A resumed run skips saved records, including failures; no budget reset.
+Gold enters only the separate evaluate command after inference.
+The shell launcher refuses a pre-existing test pointer, preflights all audit
+requests, then starts one detached tmux worker and evaluates after success.
+
+COST
+All fresh audit, Controller, fallback and failed attempts are recorded.
+Original CLH inference is reused from saved predictions; its historical cost
+is not available in this runner and is explicitly excluded from refinement cost.
+Technical fallback policy is fixed before test. Do not tune prompts or select
+another variant based on the resulting held-out test scores.
+
+FILES NEVER INCLUDED
+Patient notes, identifiers, manifests, predictions, runtime cases, result CSVs,
+model checkpoints, token ledgers, server/GPU inspection and startup commands.
+The generated server bundle uses explicit source paths only and contains no
+original experiment directories or official resource-bank payloads.

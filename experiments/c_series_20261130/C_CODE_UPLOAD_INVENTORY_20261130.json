@@ -1,0 +1,369 @@
+{
+  "remote_main_verified": "2c8f42c08fa5aa54c26e729910ab5e62c3ab03b6",
+  "source_files": [
+    {
+      "path": "experiments/c_series_20261130/C_EXPERIMENT_CODE_INDEX_20261130.txt",
+      "sha256": "44551e6fac6b299580e162343ae6ec807f2afd475432808e39d1b00f40ff4821",
+      "tracked_at_last_commit": false
+    },
+    {
+      "path": "clh_c_development_20261127_v2/README.txt",
+      "sha256": "4d8609a696d363d06b65731759814c955ade94bf11a467275ec771c541d4f0c1",
+      "tracked_at_last_commit": false
+    },
+    {
+      "path": "clh_c_development_20261127_v2/__init__.py",
+      "sha256": "56a3a0f218822fb6f13af1c774ab2ff8b70728491c91642de67550d45e62b2bd",
+      "tracked_at_last_commit": false
+    },
+    {
+      "path": "clh_c_development_20261127_v2/encoding.py",
+      "sha256": "3b1a1e4ea6ae0eaf3f71f9c68bb6537cfcb4153f7ef23f0df5e1b7031f59342d",
+      "tracked_at_last_commit": false
+    },
+    {
+      "path": "clh_c_development_20261127_v2/evaluate.py",
+      "sha256": "eaed7f4d88313b7c5ee6a34027de0d7233492115f6da9c9e5581ab8dc7e706eb",
+      "tracked_at_last_commit": false
+    },
+    {
+      "path": "clh_c_development_20261127_v2/launch.py",
+      "sha256": "c83c4522a697b80fa3a3deda4632e57cb4ee30c042ebf92b17df181de2f5813e",
+      "tracked_at_last_commit": false
+    },
+    {
+      "path": "clh_c_development_20261127_v2/pipeline.py",
+      "sha256": "4d7b233379660a535ddd843b390a6bf33e961e1cd4879639d57b523093a3babf",
+      "tracked_at_last_commit": false
+    },
+    {
+      "path": "clh_c_development_20261127_v2/prompts/addition.txt",
+      "sha256": "cf8c404d581bb9bae5949c3b378f05912e35dde9a4e3994c7dbc7c169240f74d",
+      "tracked_at_last_commit": false
+    },
+    {
+      "path": "clh_c_development_20261127_v2/prompts/discovery.txt",
+      "sha256": "ac4c81cc239f78d5fd722f701f263f3b715537bbdc1562378127f7444a1b3683",
+      "tracked_at_last_commit": false
+    },
+    {
+      "path": "clh_c_development_20261127_v2/prompts/triage.txt",
+      "sha256": "3ee9646d6951d2d31b12967f13457997cecee8c792541437dce13db0364d96b1",
+      "tracked_at_last_commit": false
+    },
+    {
+      "path": "clh_c_development_20261127_v2/queue.py",
+      "sha256": "d93032791fb3abb1dd7a7e822b974a71bcb3c57a067da8f499ecf76f4131ccce",
+      "tracked_at_last_commit": false
+    },
+    {
+      "path": "clh_c_development_20261127_v2/release.json",
+      "sha256": "a06462886eb8ae1fd93edc7ad17710a3e880097b367989e97433f4f1adfb5ffa",
+      "tracked_at_last_commit": false
+    },
+    {
+      "path": "clh_c_development_20261127_v2/run.py",
+      "sha256": "41de9a746940b54f0029549fd0f1f145afae2b04f5a6067689e451996a428f96",
+      "tracked_at_last_commit": false
+    },
+    {
+      "path": "clh_c_development_20261127_v2/tests/test_client.py",
+      "sha256": "1ef1fb5297a58857fbaec1eddccda1a36545dba89797602b0eeeb7ed93be2f3b",
+      "tracked_at_last_commit": false
+    },
+    {
+      "path": "clh_c_development_20261127_v2/tests/test_encoding_queue.py",
+      "sha256": "385dc5712327f96f61b80e29b8438e3736bd5e4fc2cb6d3723a1394caaef77cb",
+      "tracked_at_last_commit": false
+    },
+    {
+      "path": "clh_c_development_20261127_v2/tests/test_pipeline.py",
+      "sha256": "61e2f6304441c86ba17d47448e8fa06d8f2cc31af0ea0dafb67056c40a47613c",
+      "tracked_at_last_commit": false
+    },
+    {
+      "path": "clh_c_development_20261127_v2/tests/test_workflow.py",
+      "sha256": "dbdfc4f9e9c9d5893e5e47b5d68b45fe550a87dc2d5ea30d0550d744fc96903c",
+      "tracked_at_last_commit": false
+    },
+    {
+      "path": "clh_c_full_20261128_v3/README.txt",
+      "sha256": "75860adefd6f71d9146f4741520df83cf27388a81836494e5e5ac4ae1f4646b2",
+      "tracked_at_last_commit": false
+    },
+    {
+      "path": "clh_c_full_20261128_v3/__init__.py",
+      "sha256": "56a3a0f218822fb6f13af1c774ab2ff8b70728491c91642de67550d45e62b2bd",
+      "tracked_at_last_commit": false
+    },
+    {
+      "path": "clh_c_full_20261128_v3/encoding.py",
+      "sha256": "3b1a1e4ea6ae0eaf3f71f9c68bb6537cfcb4153f7ef23f0df5e1b7031f59342d",
+      "tracked_at_last_commit": false
+    },
+    {
+      "path": "clh_c_full_20261128_v3/evaluate.py",
+      "sha256": "af153bebe6b7907f68d016658b815a5ca9528656c2a9cbd4fadd64e6d56cde48",
+      "tracked_at_last_commit": false
+    },
+    {
+      "path": "clh_c_full_20261128_v3/execution.py",
+      "sha256": "2f3d34d2b0f49e1ba3b6cfa2e747976037e2c83964ef0f4991e61a9a8ed60167",
+      "tracked_at_last_commit": false
+    },
+    {
+      "path": "clh_c_full_20261128_v3/launch.py",
+      "sha256": "6b4266d3ce2bab47a27a8f6e693853a7a9c7d42c77c489717cbb56a268a7b340",
+      "tracked_at_last_commit": false
+    },
+    {
+      "path": "clh_c_full_20261128_v3/pipeline.py",
+      "sha256": "93eac7d116f500fa26391259bb001a9843228b1236607866791f0c8cef6b9361",
+      "tracked_at_last_commit": false
+    },
+    {
+      "path": "clh_c_full_20261128_v3/promotion.py",
+      "sha256": "3ff8f9ac5888fa4f5db9f9e790c23530cafb7e4bd0f155eba8e2bb1217021502",
+      "tracked_at_last_commit": false
+    },
+    {
+      "path": "clh_c_full_20261128_v3/prompts/addition.txt",
+      "sha256": "cf8c404d581bb9bae5949c3b378f05912e35dde9a4e3994c7dbc7c169240f74d",
+      "tracked_at_last_commit": false
+    },
+    {
+      "path": "clh_c_full_20261128_v3/prompts/discovery.txt",
+      "sha256": "ac4c81cc239f78d5fd722f701f263f3b715537bbdc1562378127f7444a1b3683",
+      "tracked_at_last_commit": false
+    },
+    {
+      "path": "clh_c_full_20261128_v3/prompts/triage.txt",
+      "sha256": "3ee9646d6951d2d31b12967f13457997cecee8c792541437dce13db0364d96b1",
+      "tracked_at_last_commit": false
+    },
+    {
+      "path": "clh_c_full_20261128_v3/queue.py",
+      "sha256": "09d5f2a82f7a68daf99050f5ed05802023ec5765d15a1106426b1ba786378552",
+      "tracked_at_last_commit": false
+    },
+    {
+      "path": "clh_c_full_20261128_v3/recovery.py",
+      "sha256": "31ae94ebc2b956021d41f8865dbde4c9f782434ac0750de1872fd2cacf490f07",
+      "tracked_at_last_commit": false
+    },
+    {
+      "path": "clh_c_full_20261128_v3/release.json",
+      "sha256": "cd0a9aeda0c36a0c5d8ba75b77ad323c551c7a76192f6e14397bac94ec2c4344",
+      "tracked_at_last_commit": false
+    },
+    {
+      "path": "clh_c_full_20261128_v3/run.py",
+      "sha256": "d3753fafd9a9ef11770636faddce9d67f531140c3dfd1c6a817b1ecd39103489",
+      "tracked_at_last_commit": false
+    },
+    {
+      "path": "clh_c_full_20261128_v3/status.py",
+      "sha256": "c4ff3cad17ed7aaf8e2136a44d24a9b21f09b6e8bc7d47e13569597e8b51e2b6",
+      "tracked_at_last_commit": false
+    },
+    {
+      "path": "clh_c_full_20261128_v3/tests/test_budget_metadata.py",
+      "sha256": "867c21f3d5646f41efd9c74081214e85e5bef4ff872d07fd4341413874781181",
+      "tracked_at_last_commit": false
+    },
+    {
+      "path": "clh_c_full_20261128_v3/tests/test_client.py",
+      "sha256": "68d31e7447174e582c781cfdd5eaabbd47aa01d4f0e4af97135ec991545b70d9",
+      "tracked_at_last_commit": false
+    },
+    {
+      "path": "clh_c_full_20261128_v3/tests/test_encoding_queue.py",
+      "sha256": "be2a3c54d303a7e0295aa9ff62fa88a0da5c6dcd6b027d733f33539a89bea427",
+      "tracked_at_last_commit": false
+    },
+    {
+      "path": "clh_c_full_20261128_v3/tests/test_execution.py",
+      "sha256": "358d63b23f43456b600ab45258bd78beeab4f2fd06325dcf50e89357d4b76187",
+      "tracked_at_last_commit": false
+    },
+    {
+      "path": "clh_c_full_20261128_v3/tests/test_pipeline.py",
+      "sha256": "fe0b3ca21d4c76ac3bcba4d94e0c7b7e6b99c3fe5a4b0f5abe0ba1cbd90f58a7",
+      "tracked_at_last_commit": false
+    },
+    {
+      "path": "clh_c_full_20261128_v3/tests/test_workflow.py",
+      "sha256": "c1e0cc2baf54376a7bcfec4c221ba8af5dccb690ff7afbcf91fff9804d499f72",
+      "tracked_at_last_commit": false
+    },
+    {
+      "path": "diagnostics_tests/test_all7_validation_metrics_20261130.py",
+      "sha256": "b74c867646c29555c461a771b594d853f2cbb48117d31779f6de4262b6094363",
+      "tracked_at_last_commit": false
+    },
+    {
+      "path": "diagnostics_tests/test_c08_frozen_test_20261130.py",
+      "sha256": "074e197ce3b34f05a9b4861adca1563996c42ceeee0eccab43b3dd87b9d5d5d2",
+      "tracked_at_last_commit": false
+    },
+    {
+      "path": "diagnostics_tests/test_c_pilot_recovery_20261128.py",
+      "sha256": "3ecdcf64979576ffb52218899d8ae8dbb28ebc4a3ad6450c4c012ec46fc33a3b",
+      "tracked_at_last_commit": false
+    },
+    {
+      "path": "diagnostics_tests/test_c_validation_20261128.py",
+      "sha256": "e8cedaaeb491b92a5e2787368f66596aacbdb89c7d0d93852f7accb51623bf13",
+      "tracked_at_last_commit": false
+    },
+    {
+      "path": "diagnostics_tests/test_c_validation_discovery_recovery_20261129.py",
+      "sha256": "f18b84bef63c89e09e4a48ceb6ec8e0e4a7624b65299442ce6e8ca46235d1bd9",
+      "tracked_at_last_commit": false
+    },
+    {
+      "path": "diagnostics_tests/test_full_triage_recovery_20261128.py",
+      "sha256": "0dc18df1922864b9020badd3a127fece5941d210aeacd0ae041af9e608be5813",
+      "tracked_at_last_commit": false
+    },
+    {
+      "path": "experiments/clh_c_development_20261127_v2/protocol.json",
+      "sha256": "f15eae828a01278a16df36d9e50598f4f08686230c31772f5d049cb9fbce4b65",
+      "tracked_at_last_commit": false
+    },
+    {
+      "path": "experiments/clh_c_full_20261128_v3/protocol.json",
+      "sha256": "55923fc17eb6d61281dd91697209588070190c3dd715df30b2df5132c3894836",
+      "tracked_at_last_commit": false
+    },
+    {
+      "path": "recover_clh_c_full_20261128.py",
+      "sha256": "b896ab2e871a3bb38947d11577c3ac4dd6760a12dd1ad93e2684e1d3b8a48e16",
+      "tracked_at_last_commit": false
+    },
+    {
+      "path": "recover_clh_c_pilot_20261128.py",
+      "sha256": "31ae94ebc2b956021d41f8865dbde4c9f782434ac0750de1872fd2cacf490f07",
+      "tracked_at_last_commit": false
+    },
+    {
+      "path": "recover_clh_c_validation_20261129.py",
+      "sha256": "9efac2e6b50606689d9be9dd346b4cc9f802859b9b7508424b5be09cfac6e20f",
+      "tracked_at_last_commit": false
+    },
+    {
+      "path": "run_clh_c08_test_20261130.py",
+      "sha256": "325e5bdc574672f6312d8bad73a3cebcf071296b53c6ea2538b5eee70420341f",
+      "tracked_at_last_commit": false
+    },
+    {
+      "path": "run_clh_c08_test_20261130.sh",
+      "sha256": "b358795aa6eab1ebb4de0b1687790d26c6eb98509f4ad406a1c9739ede861f7f",
+      "tracked_at_last_commit": false
+    },
+    {
+      "path": "run_clh_c_full_20261128_v3.sh",
+      "sha256": "65e21bff8e9ad4da16243f1b7ae3f95598a0eb335c41c270a773819362071019",
+      "tracked_at_last_commit": false
+    },
+    {
+      "path": "run_clh_c_v2_pilot_20261127.sh",
+      "sha256": "f2b2edf01e435c603f80e712b0ec892ec47d641a4e3c251e9d60c33162940b64",
+      "tracked_at_last_commit": false
+    },
+    {
+      "path": "run_clh_c_validation_20261128.py",
+      "sha256": "da820953dab4a8aa0526e0cd05a5eaf491101fd0c860a433f08b96ceb671f430",
+      "tracked_at_last_commit": false
+    },
+    {
+      "path": "run_clh_c_validation_20261128.sh",
+      "sha256": "ba0a10906a76cb42c95cb6855e633bd9e433107758271736582ae5d73fa9222e",
+      "tracked_at_last_commit": false
+    },
+    {
+      "path": "summarize_clh_validation_all7_20261130.py",
+      "sha256": "1e2e7dce8aec61019788584b96430032654428ef567c18d35b42c0b1ad63b902",
+      "tracked_at_last_commit": false
+    },
+    {
+      "path": "experiments/c_series_20261130/README.md",
+      "sha256": "0d847fc4632b7197b393e3eaced49d70174f4e639706183440f54e79ad663bc0",
+      "tracked_at_last_commit": false
+    },
+    {
+      "path": "experiments/c08_test_20261130/README.md",
+      "sha256": "a145c813c61f9dc83102457daeac9632725824d07c34bb0d3be73cd84a3e5786",
+      "tracked_at_last_commit": false
+    }
+  ],
+  "pinned_runtime_dependencies": {
+    "clh_refinement/__init__.py": "efcbb9779809ce4fbbbbba3ae2732c7f70876587f72e130249f88b4883efef5a",
+    "clh_refinement/client.py": "344a4bbf80d396d4f5f0c6e9264690c4db0a78aeb67e1bf036e3f9a2984c7ff9",
+    "clh_refinement/data.py": "2292510352f56ccb46f9ab71b75a572cb0a3edce031a9e6d26a497af8be2abbe",
+    "clh_refinement/evaluate.py": "b1f67d83f7fa51f3d1572db7191c713806f9be06e7408f61c22bd7b9b2e72d2b",
+    "clh_refinement/prompts/auditor.txt": "7cee07c3767b393a829f552aec25ce6ba708102060555c127d73e402708bbd80",
+    "clh_refinement/prompts/controller.txt": "768b0764444cc2c855fa6aa712def5b6e900512e6b8197fe82e6d59bdbda0c65",
+    "clh_refinement/protocol.py": "aabdd30d47f6dbd86e8265ce7356e8b09507fb51f1cdd8765e8c1382535a633b",
+    "clh_refinement/reference.py": "377893a77b2f9d848f2f375493c26f960cc5f7b6937218d480f8eed473261e29",
+    "clh_refinement/run.py": "347697383121121f2ff5d2b2ce91ed3338395f0a1dd9210bf153288f65cfff14",
+    "clh_refinement_b_20261126/README.md": "adc924af4cc226a50d4fb4070c73a61f2a0fefc461ad21c9f825e29ef32b2b7b",
+    "clh_refinement_b_20261126/__init__.py": "7e564b494f470c4a06d2c9e2e8f023fdd3848867a7b2ffe56d66b773ddeb4c5a",
+    "clh_refinement_b_20261126/costs.py": "be64672137f82bea0b0a48ecf649ea785b2b5452f82c5ca4d636bb8d1e70434f",
+    "clh_refinement_b_20261126/evaluate.py": "d4125b1faf51dd879edbe93ac9602d60e8d61f4e0db2c9afc93a4fccb41745db",
+    "clh_refinement_b_20261126/evidence.py": "11f96119deb9cb4d4e573e228ca2cbbb42badc4a7338a628c32f3a20d77bd91e",
+    "clh_refinement_b_20261126/launch.sh": "7b55b0f1dfe7c2b4aa577e7db8b0405e46562b282f7e4f1e2117798a5847c5e6",
+    "clh_refinement_b_20261126/pipeline.py": "9ed14cf6f6a917196afe38e140fdbfd58df1001433a240e9ee57b6dd27b19559",
+    "clh_refinement_b_20261126/retrieval.py": "3ee5786bb17bf9d249e270c3b9d125a7278500021f5f07dd588140fc60674d9e",
+    "clh_refinement_b_20261126/study.py": "872c739bf24e0ca3d6d0809466ebdd937238a8c6b4126585b2aea908f3de8d66",
+    "clh_refinement_b_20261126/tests/test_experiments.py": "d13297136a36ee18064fc0471d4382ac2f3123ceb4f93a99896c2dadb790a973",
+    "clh_refinement_b_20261126/worker.sh": "3e22ffad035e9896bc9b392d28ef089f21c4db4b22d18ca23e9abbcc4553b037",
+    "clh_refinement_recovery/__init__.py": "3357b50264630614928c5c20c56283fdcdab88293ad2575811d97a26237d3c58",
+    "clh_refinement_recovery/core.py": "d05d13988a7ccb989386e5842feffd98a8e19f95a77ecd27cddeb7c8217e7f3b",
+    "clh_refinement_v2a_r1/__init__.py": "84e336af3529eb2c5ba53cf56d934124af7e24941bdd8c8093722e29c431989c",
+    "clh_refinement_v2a_r1/reference.py": "f86d15b6b7eb669d2d8fcc29bc8e3ef9d4a35edad028ee05f4251d30f9f32991",
+    "gold_error_analysis/__init__.py": "229c3ef8477b7979b08fc1ebad579ce8f917af0d6841a3d48a95e93a85f10c3c",
+    "gold_error_analysis/build_icd2022.py": "df1aff739fb3f297d0b6471d892b169bc9956d8c38c8b7fca3269a00caa3bbbc",
+    "gold_error_analysis/data.py": "df6a525a8637c846842d0789dbeb1a947f34a684c08b1f83cfa30ad2121f6fea",
+    "gold_error_analysis/icd2022.py": "2820619f77d692de95755c3f6bf46736c0e73d1b0de5baf83027fa4e8d863f33",
+    "gold_error_analysis/protocol.py": "b02929b453c45f25ba41d8f5f794097de423f7d8450dbed757f6e6a5509d946c",
+    "gold_error_analysis/references/icd2022/manifest.json": "5cd8f7977b0bdac8eb2d0fe85242781d1fe35f51808f1ed4397c1ec04fd38660",
+    "gold_error_analysis/references/icd2022/reference.json.gz": "eb2eb45af875d7c6f2f4cba7ba651a5c86be9a53dc3bb1c6c84b09e4059889ff",
+    "gold_error_analysis/report.py": "fcd20d20a4f87910747fe51dd375a158521facc860ae2d77e77dfbb543bf368a",
+    "clh_c_development_20261127_v2/__init__.py": "56a3a0f218822fb6f13af1c774ab2ff8b70728491c91642de67550d45e62b2bd",
+    "clh_c_development_20261127_v2/encoding.py": "3b1a1e4ea6ae0eaf3f71f9c68bb6537cfcb4153f7ef23f0df5e1b7031f59342d",
+    "clh_c_development_20261127_v2/evaluate.py": "eaed7f4d88313b7c5ee6a34027de0d7233492115f6da9c9e5581ab8dc7e706eb",
+    "clh_c_development_20261127_v2/launch.py": "c83c4522a697b80fa3a3deda4632e57cb4ee30c042ebf92b17df181de2f5813e",
+    "clh_c_development_20261127_v2/pipeline.py": "4d7b233379660a535ddd843b390a6bf33e961e1cd4879639d57b523093a3babf",
+    "clh_c_development_20261127_v2/prompts/addition.txt": "cf8c404d581bb9bae5949c3b378f05912e35dde9a4e3994c7dbc7c169240f74d",
+    "clh_c_development_20261127_v2/prompts/discovery.txt": "ac4c81cc239f78d5fd722f701f263f3b715537bbdc1562378127f7444a1b3683",
+    "clh_c_development_20261127_v2/prompts/triage.txt": "3ee9646d6951d2d31b12967f13457997cecee8c792541437dce13db0364d96b1",
+    "clh_c_development_20261127_v2/queue.py": "d93032791fb3abb1dd7a7e822b974a71bcb3c57a067da8f499ecf76f4131ccce",
+    "clh_c_development_20261127_v2/run.py": "41de9a746940b54f0029549fd0f1f145afae2b04f5a6067689e451996a428f96",
+    "experiments/clh_c_development_20261127_v2/protocol.json": "f15eae828a01278a16df36d9e50598f4f08686230c31772f5d049cb9fbce4b65",
+    "run_clh_c_v2_pilot_20261127.sh": "f2b2edf01e435c603f80e712b0ec892ec47d641a4e3c251e9d60c33162940b64",
+    "clh_c_full_20261128_v3/__init__.py": "56a3a0f218822fb6f13af1c774ab2ff8b70728491c91642de67550d45e62b2bd",
+    "clh_c_full_20261128_v3/encoding.py": "3b1a1e4ea6ae0eaf3f71f9c68bb6537cfcb4153f7ef23f0df5e1b7031f59342d",
+    "clh_c_full_20261128_v3/evaluate.py": "af153bebe6b7907f68d016658b815a5ca9528656c2a9cbd4fadd64e6d56cde48",
+    "clh_c_full_20261128_v3/execution.py": "2f3d34d2b0f49e1ba3b6cfa2e747976037e2c83964ef0f4991e61a9a8ed60167",
+    "clh_c_full_20261128_v3/launch.py": "6b4266d3ce2bab47a27a8f6e693853a7a9c7d42c77c489717cbb56a268a7b340",
+    "clh_c_full_20261128_v3/pipeline.py": "93eac7d116f500fa26391259bb001a9843228b1236607866791f0c8cef6b9361",
+    "clh_c_full_20261128_v3/promotion.py": "3ff8f9ac5888fa4f5db9f9e790c23530cafb7e4bd0f155eba8e2bb1217021502",
+    "clh_c_full_20261128_v3/prompts/addition.txt": "cf8c404d581bb9bae5949c3b378f05912e35dde9a4e3994c7dbc7c169240f74d",
+    "clh_c_full_20261128_v3/prompts/discovery.txt": "ac4c81cc239f78d5fd722f701f263f3b715537bbdc1562378127f7444a1b3683",
+    "clh_c_full_20261128_v3/prompts/triage.txt": "3ee9646d6951d2d31b12967f13457997cecee8c792541437dce13db0364d96b1",
+    "clh_c_full_20261128_v3/queue.py": "09d5f2a82f7a68daf99050f5ed05802023ec5765d15a1106426b1ba786378552",
+    "clh_c_full_20261128_v3/recovery.py": "31ae94ebc2b956021d41f8865dbde4c9f782434ac0750de1872fd2cacf490f07",
+    "clh_c_full_20261128_v3/run.py": "d3753fafd9a9ef11770636faddce9d67f531140c3dfd1c6a817b1ecd39103489",
+    "clh_c_full_20261128_v3/status.py": "c4ff3cad17ed7aaf8e2136a44d24a9b21f09b6e8bc7d47e13569597e8b51e2b6",
+    "experiments/clh_c_full_20261128_v3/protocol.json": "55923fc17eb6d61281dd91697209588070190c3dd715df30b2df5132c3894836",
+    "run_clh_c_full_20261128_v3.sh": "65e21bff8e9ad4da16243f1b7ae3f95598a0eb335c41c270a773819362071019",
+    "run_clh_c08_test_20261130.py": "325e5bdc574672f6312d8bad73a3cebcf071296b53c6ea2538b5eee70420341f",
+    "run_clh_c08_test_20261130.sh": "b358795aa6eab1ebb4de0b1687790d26c6eb98509f4ad406a1c9739ede861f7f",
+    "run_clh_c_validation_20261128.py": "da820953dab4a8aa0526e0cd05a5eaf491101fd0c860a433f08b96ceb671f430",
+    "recover_clh_c_full_20261128.py": "b896ab2e871a3bb38947d11577c3ac4dd6760a12dd1ad93e2684e1d3b8a48e16",
+    "summarize_clh_validation_all7_20261130.py": "1e2e7dce8aec61019788584b96430032654428ef567c18d35b42c0b1ad63b902"
+  },
+  "private_results_included": false,
+  "pushed": false
+}

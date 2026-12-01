@@ -1,0 +1,117 @@
+{
+  "protocol_version": "clh_c_development_20261127_v2",
+  "implementation_status": "v2_lossless_encoding_and_matched_top8_control_not_live_verified",
+  "scope": "Development only. Preserve all existing releases. No validation or test execution in this round.",
+  "reference": "Completed B1, with frozen V1 retained as an additional comparator",
+  "cohort": {
+    "patients": 178,
+    "admissions": 183,
+    "evaluated_notes": 355
+  },
+  "pilot": {
+    "patients": 30,
+    "selection": "Sort development SUBJECT_ID by SHA256 of CLH_C_DEV_PILOT_20261127|SUBJECT_ID, then take the first 30; include all their evaluated notes and admissions",
+    "purpose": "Operational checks, context/token checks and predefined general error review; not a performance-based subset",
+    "full_development": "Every predeclared eligible arm is evaluated on all 178 patients. Pilot responses may be reused only when source, prompt, request, model and input hashes are identical."
+  },
+  "fixed": {
+    "model": "qwen38-27b",
+    "expected_model_root": "/netapp3/raw_data3/share/llm_public_host/Qwen3.8-27B",
+    "enable_thinking": false,
+    "temperature": 0,
+    "top_p": 1,
+    "seed": 1,
+    "minimum_server_context": 65536,
+    "knowledge": "Existing pinned FY2022 bank, descriptions, Index and coding rules",
+    "input_scope": "The same individual evaluated ICD-10-CM notes; no additional admission notes",
+    "evaluation": "Same canonical formatting and unordered code sets; note-level secondary; admission union primary; patient-level bootstrap",
+    "runtime_gold": false,
+    "hardware_commands_in_repository": false
+  },
+  "arms": {
+    "B1": {
+      "type": "frozen_completed_reference",
+      "rerun": false
+    },
+    "C24": {
+      "hypothesis": "Deeper retrieval can recover documented codes absent from the top eight without excessive new false positives",
+      "input": "Frozen B1 baseline runtime cases and frozen V1 audit reused by B1; never completed B1 final predictions as the starting set",
+      "change": "Top24 tools plus the same compact encoding used in C08. All note, rule and candidate content retained. Controller prompt and correction rules unchanged.",
+      "audit_calls": 0,
+      "controller": "Regenerate active Controller decisions; never reuse original noncompact B1 Controller generations.",
+      "context_overflow": "Explicit failure and B1 fallback; retain the note in evaluation. Never silently shrink the pool, truncate notes or omit rules.",
+      "analysis": "Report gained TP, lost TP, removed FP and new FP; trace changes to individual issues. The treatment is larger candidate/reference context, not proof of a pure rank effect."
+    },
+    "COV8": {
+      "hypothesis": "Independent evidence-first concept discovery can recover omissions beyond the frozen audit",
+      "input": "B1 final output is the immutable starting set; independent discovery reads only the same clinical note and source IDs, without predictions, gold or past gold-informed analyses",
+      "discovery": "One bounded scan of the whole evaluated note, covering diagnoses, ongoing chronic disease, complications, history/status and documented long-term use. At most 24 deduplicated concepts with exact source IDs, assertion, temporality and experiencer; no guessed codes.",
+      "coverage_triage": "A separate Controller compares discovered concepts to B1 codes and descriptions; keep covered concepts, route at most eight clearly uncovered concepts to tools and record every deferred/capped concept",
+      "retrieval": "Frozen B1 Retriever, candidate_limit=8; no new aliases or ranking changes",
+      "correction": "At most two batches of four concepts. Controller can add evidence-supported valid FY2022 codes or defer. It cannot delete or replace any B1 code.",
+      "consistency": "An affirmed historical concept is distinct from a negated current condition. Contradictory fields require one bounded consistency repair or deferral; never automatically turn unknown/negated into affirmed.",
+      "limits": "Preserving B1 codes prevents set-based TP deletion, but does not guarantee F1 or precision improvement. This arm tests the whole discovery/coverage/addition subsystem, not the isolated discovery prompt.",
+      "generation_budget": {
+        "initial_output_tokens": 4096,
+        "maximum_output_tokens": 8192,
+        "maximum_attempts_per_stage": 2,
+        "increase_only_on_length": true
+      },
+      "failure": "Keep B1 output and record failure; retain the note in every metric and all recorded costs. Never count fallback as successful inference."
+    },
+    "C08": {
+      "type": "matched_serialization_control",
+      "input": "Same original baseline and frozen audit as C24",
+      "change": "Top8 B1 tools and original Controller prompt, with lossless compact JSON encoding. Regenerate active Controller decisions; do not reuse original noncompact B1 decisions."
+    }
+  },
+  "execution": {
+    "order": "Same 49-note pilot. C08 then C24 sequentially on the same API; COV8 concurrently on a second API. Do not run both retrieval arms concurrently on their shared endpoint.",
+    "no_combination_yet": true,
+    "no_C40_yet": "Top24 covers 77 of the 109 newly reachable items. A further direct top40 arm is deferred to avoid adding a third unconstrained experiment.",
+    "preflight": "All three arms before launch; C08/C24 Controller payloads use matched compact JSON. Dependent COV8 requests remain dynamically checked before generation. No content pruning.",
+    "operational_stop": "Stop on unknown server-side request status, first ambiguous transport error or two consecutive structural/context failures; investigate without silently regenerating requests.",
+    "success_requirement": "All 355 selected notes resolved or explicitly accounted for; strict success is zero failed/incomplete notes. Fallback-inclusive metrics are also mandatory."
+  },
+  "evaluation": {
+    "important_metrics": [
+      "f1_micro",
+      "f1_macro",
+      "precision",
+      "recall"
+    ],
+    "bootstrap": {
+      "unit": "patient",
+      "replicates": 10000,
+      "seed": 1,
+      "paired": true,
+      "interpretation": "Exploratory intervals; development was used for hypothesis formation, so intervals do not establish generalization"
+    },
+    "suggested_promotion_targets_vs_B1": {
+      "f1_micro_absolute_gain": 0.015,
+      "f1_macro_absolute_gain": 0.01,
+      "maximum_precision_absolute_drop": 0.01,
+      "maximum_recall_absolute_drop": 0.0,
+      "strict_failed_notes": 0
+    },
+    "stretch_target": {
+      "f1_micro_absolute_gain": 0.03,
+      "guaranteed": false
+    },
+    "cost_review": "Report new experiment expenditure separately from attributable full refinement cost. Count shared Auditor once, include failed attempts and report unknown usage as unknown. Promotion targets are research criteria, not guarantees or automatic validation launch rules.",
+    "selection": "Compare C24 with both C08 and B1, and COV8 with B1. Encoding changes alone do not establish a retrieval-depth benefit. Choose at most one next candidate after development review; no automatic validation/test launch.",
+    "primary_depth_comparison": "C24 minus C08; C08 minus B1 measures serialization/control regeneration; C24 minus B1 is an overall comparison with both differences."
+  },
+  "gold_boundaries": {
+    "allowed": "Offline development evaluation and systematic development error analysis",
+    "forbidden": "Using the 109 gold-identified items, code answers, admission IDs, or validation/test outcomes as runtime routing rules or prompt exemplars"
+  },
+  "serialization": {
+    "arms": [
+      "C08",
+      "C24"
+    ],
+    "policy": "Compact JSON separators outside string values only; parsed payload equality verified; no candidate, rule or note content removed",
+    "COV8": "Same request encoding and clinical behavior as v1"
+  }
+}

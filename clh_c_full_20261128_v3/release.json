@@ -1,0 +1,21 @@
+{
+  "method": "clh_c_full_20261128_v3",
+  "sources": {
+    "clh_c_full_20261128_v3/__init__.py": "56a3a0f218822fb6f13af1c774ab2ff8b70728491c91642de67550d45e62b2bd",
+    "clh_c_full_20261128_v3/encoding.py": "3b1a1e4ea6ae0eaf3f71f9c68bb6537cfcb4153f7ef23f0df5e1b7031f59342d",
+    "clh_c_full_20261128_v3/evaluate.py": "af153bebe6b7907f68d016658b815a5ca9528656c2a9cbd4fadd64e6d56cde48",
+    "clh_c_full_20261128_v3/execution.py": "2f3d34d2b0f49e1ba3b6cfa2e747976037e2c83964ef0f4991e61a9a8ed60167",
+    "clh_c_full_20261128_v3/launch.py": "6b4266d3ce2bab47a27a8f6e693853a7a9c7d42c77c489717cbb56a268a7b340",
+    "clh_c_full_20261128_v3/pipeline.py": "93eac7d116f500fa26391259bb001a9843228b1236607866791f0c8cef6b9361",
+    "clh_c_full_20261128_v3/promotion.py": "3ff8f9ac5888fa4f5db9f9e790c23530cafb7e4bd0f155eba8e2bb1217021502",
+    "clh_c_full_20261128_v3/prompts/addition.txt": "cf8c404d581bb9bae5949c3b378f05912e35dde9a4e3994c7dbc7c169240f74d",
+    "clh_c_full_20261128_v3/prompts/discovery.txt": "ac4c81cc239f78d5fd722f701f263f3b715537bbdc1562378127f7444a1b3683",
+    "clh_c_full_20261128_v3/prompts/triage.txt": "3ee9646d6951d2d31b12967f13457997cecee8c792541437dce13db0364d96b1",
+    "clh_c_full_20261128_v3/queue.py": "09d5f2a82f7a68daf99050f5ed05802023ec5765d15a1106426b1ba786378552",
+    "clh_c_full_20261128_v3/recovery.py": "31ae94ebc2b956021d41f8865dbde4c9f782434ac0750de1872fd2cacf490f07",
+    "clh_c_full_20261128_v3/run.py": "d3753fafd9a9ef11770636faddce9d67f531140c3dfd1c6a817b1ecd39103489",
+    "clh_c_full_20261128_v3/status.py": "c4ff3cad17ed7aaf8e2136a44d24a9b21f09b6e8bc7d47e13569597e8b51e2b6",
+    "experiments/clh_c_full_20261128_v3/protocol.json": "55923fc17eb6d61281dd91697209588070190c3dd715df30b2df5132c3894836",
+    "run_clh_c_full_20261128_v3.sh": "65e21bff8e9ad4da16243f1b7ae3f95598a0eb335c41c270a773819362071019"
+  }
+}
